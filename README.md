@@ -18,6 +18,7 @@ Although this project was quite challenging at some points, it was quite enjoyab
 ## Tools used for this project:
 - HTML
 - CSS
+- Vscode
 
 ## Ai Assistance:
 I had used Claude as an AI assistant during parts of this project.
