@@ -12,7 +12,7 @@ Although this project was quite challenging at some points, it was quite enjoyab
 ## Features:
 - Spiderman falling from above
 - Moving clouds in the background
-- Animated movement and transistions
+- Animated movement and transitions
 - a simple visual scene focused on motion
 
 ## Tools used for this project:
